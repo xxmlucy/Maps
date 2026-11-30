@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# OK autograder artifacts
+.ok_storage
+.ok_history
+.ok_messages
+*.zip
+
+# Editors / IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
