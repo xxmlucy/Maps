@@ -6,7 +6,6 @@ Restaurant clustering and rating prediction on Yelp data from Berkeley, CA
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Course](https://img.shields.io/badge/UC%20Berkeley-CS%2088-003262)
-![Term](https://img.shields.io/badge/Fall-2021-FDB515)
 
 <img src="docs/images/voronoi.png" alt="Voronoi diagram of Berkeley restaurants grouped into k-means clusters" width="600">
 
@@ -19,7 +18,7 @@ Berkeley restaurants. It groups restaurants by location with **k-means
 clustering** and draws the result as a **Voronoi diagram** on a map, coloring
 each region by a user's (actual or predicted) rating. I implemented the
 clustering, the data abstractions and the search/rating pipeline in Python as
-Project 1 of UC Berkeley's CS 88 (Fall 2021).
+Project 1 of UC Berkeley's CS 88.
 
 ## Features
 
@@ -105,7 +104,7 @@ Python 3 (standard library only), D3.js, Google Maps JavaScript API.
 
 ## Acknowledgments
 
-Built for **UC Berkeley CS 88 (Computational Structures in Data Science), Fall 2021**,
+Built for **UC Berkeley CS 88 (Computational Structures in Data Science)**,
 Project 1: Yelp Maps. Skeleton code, data, the visualization front end and the
 demo image were provided by course staff; I implemented the project questions
 in `utils.py`, `abstractions.py` and `recommend.py`.
